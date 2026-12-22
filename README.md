@@ -6,6 +6,7 @@ Homebrew tap for [Kirk Lin](https://github.com/kirklin)'s apps and fonts.
 
 ```bash
 brew install --cask kirklin/tap/magpie
+brew install --cask kirklin/tap/paralog
 brew install --cask kirklin/tap/worldclock
 brew install --cask kirklin/tap/font-kirk-mono
 ```
@@ -32,6 +33,7 @@ brew install --cask magpie
 | Cask | Description |
 | --- | --- |
 | [`magpie`](./Casks/magpie.rb) | Fast, modern clipboard manager built with Tauri, React, and Rust — [source](https://github.com/kirklin/magpie) |
+| [`paralog`](./Casks/paralog.rb) | Fast Git client for the desktop — [source](https://github.com/kirklin/paralog) |
 | [`worldclock`](./Casks/worldclock.rb) | Menu bar clock for working across time zones, for Apple silicon — [source](https://github.com/kirklin/worldclock) |
 | [`font-kirk-mono`](./Casks/font-kirk-mono.rb) | Monospaced typeface for code, with ligatures — [source](https://github.com/kirklin/kirk-mono) |
 
