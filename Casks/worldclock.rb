@@ -1,6 +1,6 @@
 cask "worldclock" do
   version "0.2.0"
-  sha256 "c743ca623f7cfd8257f4a4119da078ea6a2aae03c47a3d6433979edab753aa3b"
+  sha256 "c76a8828a823922fdca9ddcb3e2291a7815297256a31c8d37f3cabc1eb86ed2b"
 
   url "https://github.com/kirklin/worldclock/releases/download/v#{version}/World-Clock-#{version}.zip"
   name "World Clock"
