@@ -6,6 +6,7 @@ Homebrew tap for [Kirk Lin](https://github.com/kirklin)'s apps and fonts.
 
 ```bash
 brew install --cask kirklin/tap/magpie
+brew install --cask kirklin/tap/worldclock
 brew install --cask kirklin/tap/font-kirk-mono
 ```
 
@@ -31,9 +32,10 @@ brew install --cask magpie
 | Cask | Description |
 | --- | --- |
 | [`magpie`](./Casks/magpie.rb) | Fast, modern clipboard manager built with Tauri, React, and Rust — [source](https://github.com/kirklin/magpie) |
+| [`worldclock`](./Casks/worldclock.rb) | Menu bar clock for working across time zones, for Apple silicon — [source](https://github.com/kirklin/worldclock) |
 | [`font-kirk-mono`](./Casks/font-kirk-mono.rb) | Monospaced typeface for code, with ligatures — [source](https://github.com/kirklin/kirk-mono) |
 
-> Magpie is ad-hoc signed but not yet Apple-notarized. The cask strips the
-> quarantine flag on install, so a plain `brew install --cask magpie` works. If
-> macOS still reports it as "damaged", run
-> `brew reinstall --cask --no-quarantine magpie`.
+> The apps are ad-hoc signed but not yet Apple-notarized. The casks strip the
+> quarantine flag on install, so a plain `brew install --cask` works. If macOS
+> still reports an app as "damaged", run
+> `xattr -dr com.apple.quarantine "/Applications/<name>.app"`.
