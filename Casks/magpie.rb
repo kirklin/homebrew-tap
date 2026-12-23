@@ -1,9 +1,9 @@
 cask "magpie" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.1"
-  sha256 arm:   "14039a18320c82b1fc4dddc7d2e14ea334e09dbff6e0029d8aa40ffa92d6a554",
-         intel: "fe9448c787151f6abbcc181fb67faadb4c708536a7a0e50672200a568d290693"
+  version "0.8.0"
+  sha256 arm:   "61907e174cdd711f03dd45719b91779d99142fd2381c6d8a03f808f11a642664",
+         intel: "78fd9025049dfce5997003529652775061fb52c1809344f597d14f6398510634"
 
   url "https://github.com/kirklin/magpie/releases/download/v#{version}/Magpie_#{version}_#{arch}.dmg"
   name "Magpie"
