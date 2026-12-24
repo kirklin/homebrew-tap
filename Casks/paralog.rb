@@ -2,8 +2,8 @@ cask "paralog" do
   arch arm: "aarch64", intel: "x64"
 
   version "0.1.0"
-  sha256 arm:   "0000000000000000000000000000000000000000000000000000000000000000",
-         intel: "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 arm:   "42cca234e7bfb8c3d66aa91d35bbf03d04031545c766f78ba0d9b497770abb71",
+         intel: "4ebb8bb56aaa00856f9fed374d141c753052c14b3aa3bc870edf6006b6dc5171"
 
   url "https://github.com/kirklin/paralog/releases/download/v#{version}/Paralog_#{version}_#{arch}.dmg"
   name "Paralog"
